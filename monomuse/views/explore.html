@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore | MonoMuse</title>
+  <meta name="description" content="Our mission, history, and location — MonoMuse, 1 Schenley Park, Pittsburgh.">
+  <meta name="theme-color" content="#0f3523">
+  <link rel="icon" href="../static/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="../static/vendor/leaflet/leaflet.css">
+  <script src="../static/vendor/leaflet/leaflet.js" defer></script>
+  <link rel="stylesheet" href="../static/style.css">
+  <script src="../static/script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="MonoMuse Museum, home">Mono<span class="brand-muse">Muse</span><span class="brand-sub">Museum</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="../index.html">Home</a>
+        <a href="explore.html" aria-current="page">Explore</a>
+        <a href="exhibitions.html">Exhibitions</a>
+        <a href="tickets.html">Tickets</a>
+        <a href="checkout.html">Checkout <span class="cart-badge" data-cart-count aria-label="items in cart"></span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow eyebrow-light">Explore</p>
+    <h1>Our story, our mission, our home.</h1>
+    <p>Learn what drives MonoMuse and how to find us in Schenley Park.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="prose stack">
+      <div class="reveal">
+        <h2>Our Mission</h2>
+        <p>At MonoMuse, our mission is to explore the evolving relationship between art and nature. We aim to inspire curiosity, creativity, and critical thinking by showcasing innovative works that challenge how people experience and interpret the world around them. Through immersive exhibitions and interactive design, we strive to make contemporary art accessible, engaging, and meaningful for all visitors.</p>
+      </div>
+      <div class="reveal">
+        <h2>Who We Serve</h2>
+        <p>MonoMuse is designed for a diverse community of visitors, including students, artists, and curious minds of all ages. We welcome those who are passionate about creativity as well as those encountering contemporary art for the first time. Through inclusive programming and interactive experiences, MonoMuse aims to make art and nature accessible, engaging, and relevant to everyone.</p>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <h2>Our History</h2>
+      <ol class="timeline">
+        <li><span class="year">2018</span><h3>The Idea</h3><p>MonoMuse began as a concept among a group of designers and gardeners who wanted to create a space dedicated to natural and interactive art.</p></li>
+        <li><span class="year">2020</span><h3>Development</h3><p>Planning and design efforts took shape, focusing on building immersive environments that blend physical and natural experiences.</p></li>
+        <li><span class="year">2023</span><h3>Opening</h3><p>MonoMuse officially opened its doors to the public, featuring its first series of interactive exhibitions and installations.</p></li>
+        <li><span class="year">Today</span><h3>Growing</h3><p>MonoMuse continues to grow as a hub for innovation, regularly introducing new exhibitions, collaborations, and events that explore the future of art and nature.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="location">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Location</p>
+      <h2>Find us in Schenley Park.</h2>
+    </div>
+    <div class="map-wrap">
+      <div id="map" role="region" aria-label="Map showing MonoMuse at 1 Schenley Park, Pittsburgh"></div>
+      <div class="card">
+        <ul class="info-list">
+          <li><b>Address</b><span>1 Schenley Park<br>Pittsburgh, PA 15213</span></li>
+          <li><b>Hours</b><span>Tue–Fri 10 AM – 6 PM<br>Sat 10 AM – 8 PM<br>Sun 11 AM – 5 PM<br>Closed Mondays</span></li>
+        </ul>
+        <div class="stack" style="gap:.75rem">
+          <a class="btn btn-block" href="https://www.google.com/maps/dir/?api=1&destination=40.4390,-79.9480" target="_blank" rel="noopener">Directions in Google Maps</a>
+          <a class="btn btn-ghost btn-block" href="https://www.openstreetmap.org/?mlat=40.4390&mlon=-79.9480#map=15/40.4390/-79.9480" target="_blank" rel="noopener">Open in OpenStreetMap</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="../index.html">Mono<span class="brand-muse">Muse</span></a>
+        <p>A contemporary museum exploring the connection between art, nature, and human creativity.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li>1 Schenley Park</li>
+          <li>Pittsburgh, PA 15213</li>
+          <li>Tue–Fri 10–6 · Sat 10–8 · Sun 11–5</li>
+          <li>Closed Mondays</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="../index.html">Home</a></li><li><a href="explore.html">Explore</a></li><li><a href="exhibitions.html">Exhibitions</a></li><li><a href="tickets.html">Tickets</a></li><li><a href="checkout.html">Checkout</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-year>2026</span> MonoMuse. All rights reserved.</p>
+      <p>MonoMuse is a fictional museum created as a web design project.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
