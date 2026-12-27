@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout | MonoMuse</title>
+  <meta name="description" content="Complete your MonoMuse ticket purchase.">
+  <meta name="theme-color" content="#0f3523">
+  <link rel="icon" href="../static/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="../static/style.css">
+  <script src="../static/script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="MonoMuse Museum, home">Mono<span class="brand-muse">Muse</span><span class="brand-sub">Museum</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="../index.html">Home</a>
+        <a href="explore.html">Explore</a>
+        <a href="exhibitions.html">Exhibitions</a>
+        <a href="tickets.html">Tickets</a>
+        <a href="checkout.html" aria-current="page">Checkout <span class="cart-badge" data-cart-count aria-label="items in cart"></span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow eyebrow-light">Checkout</p>
+    <h1>Almost there.</h1>
+    <p>Review your order, add a little extra if you’d like, and you’re done.</p>
+    <ol class="steps" aria-label="Purchase steps">
+      <li class="is-done">Tickets</li><li class="is-current">Checkout</li><li>Confirmation</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+
+    <div id="checkout-empty" class="card empty" hidden>
+      <h2>Your cart is empty</h2>
+      <p id="empty-msg">Choose a date and some tickets first, then come back here to check out.</p>
+      <a class="btn" href="tickets.html">Choose tickets</a>
+    </div>
+
+    <div id="checkout-layout" class="checkout-layout" hidden>
+      <form id="checkout-form" class="stack" novalidate>
+
+        <fieldset class="card">
+          <legend>Your details</legend>
+          <div class="row">
+            <div class="field"><label for="name">Full name</label><input type="text" id="name" autocomplete="name" required><p class="field-error" id="err-name"></p></div>
+            <div class="field"><label for="email">Email</label><input type="email" id="email" autocomplete="email" required><p class="field-error" id="err-email"></p></div>
+          </div>
+          <div class="field" id="member-id-field" hidden>
+            <label for="member-id">Member ID</label>
+            <input type="text" id="member-id" autocomplete="off" placeholder="Required for Member tickets">
+            <p class="field-error" id="err-member-id"></p>
+          </div>
+        </fieldset>
+
+        <fieldset class="card">
+          <legend>Support MonoMuse</legend>
+          <label class="option" for="membership">
+            <input type="checkbox" id="membership">
+            <div><b>Become a member · +$40</b><span>Free entry to every exhibition and support for new installations.</span></div>
+          </label>
+          <div class="field" style="margin-top:1.5rem">
+            <label id="donate-label">Add a donation <span class="opt">(optional)</span></label>
+            <div class="chips" role="group" aria-labelledby="donate-label">
+              <button class="chip" type="button" data-donate="0" aria-pressed="true">No thanks</button>
+              <button class="chip" type="button" data-donate="5" aria-pressed="false">$5</button>
+              <button class="chip" type="button" data-donate="10" aria-pressed="false">$10</button>
+              <button class="chip" type="button" data-donate="25" aria-pressed="false">$25</button>
+              <button class="chip" type="button" data-donate="50" aria-pressed="false">$50</button>
+            </div>
+            <label for="donation-custom" class="opt" style="font-weight:500">Or enter an amount ($)</label>
+            <input type="number" id="donation-custom" min="0" step="1" inputmode="numeric" placeholder="0">
+          </div>
+        </fieldset>
+
+        <fieldset class="card" id="payment-fieldset">
+          <legend>Payment</legend>
+          <div class="demo-note"><span aria-hidden="true">⚠️</span><span><strong>Demo checkout.</strong> MonoMuse is a fictional museum, so no payment is processed and nothing is sent anywhere. Please don’t enter a real card number.</span></div>
+          <div class="field"><label for="card-name">Name on card</label><input type="text" id="card-name" autocomplete="cc-name"><p class="field-error" id="err-card-name"></p></div>
+          <div class="field"><label for="card-number">Card number</label><input type="text" id="card-number" inputmode="numeric" autocomplete="cc-number" placeholder="1234 5678 9012 3456"><p class="field-error" id="err-card-number"></p></div>
+          <div class="row-3">
+            <div class="field"><label for="card-exp">Expiry</label><input type="text" id="card-exp" inputmode="numeric" autocomplete="cc-exp" placeholder="MM / YY"><p class="field-error" id="err-card-exp"></p></div>
+            <div class="field"><label for="card-cvc">CVC</label><input type="text" id="card-cvc" inputmode="numeric" autocomplete="cc-csc" placeholder="123"><p class="field-error" id="err-card-cvc"></p></div>
+            <div class="field"><label for="card-zip">ZIP</label><input type="text" id="card-zip" inputmode="numeric" autocomplete="postal-code" placeholder="15213"><p class="field-error" id="err-card-zip"></p></div>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button class="btn btn-block" type="submit" id="submit-btn">Complete purchase</button>
+          <p class="small"><a href="tickets.html">← Change date or tickets</a></p>
+        </div>
+      </form>
+
+      <aside class="card summary sticky" aria-labelledby="co-title">
+        <h3 id="co-title">Order summary</h3>
+        <div class="sum-date" id="co-date"></div>
+        <ul class="sum-lines" id="co-lines"></ul>
+        <div class="sum-total"><span>Total</span><span id="co-total">$0</span></div>
+        <p class="small">Student tickets require a valid student ID at entry. Member tickets require your member ID.</p>
+      </aside>
+    </div>
+
+    <div id="confirmation" class="card confirmation" tabindex="-1" hidden>
+      <div class="check" aria-hidden="true">✓</div>
+      <h2>You’re all set, <span id="conf-name"></span>!</h2>
+      <p>A confirmation has been prepared for <strong id="conf-email"></strong>.</p>
+      <div class="order-id">Order <span id="conf-id"></span></div>
+      <ul class="sum-lines receipt" id="conf-receipt"></ul>
+      <div class="actions">
+        <button class="btn" type="button" id="ics-btn">Add to calendar</button>
+        <a class="btn btn-ghost" href="../index.html">Back to home</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="../index.html">Mono<span class="brand-muse">Muse</span></a>
+        <p>A contemporary museum exploring the connection between art, nature, and human creativity.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li>1 Schenley Park</li>
+          <li>Pittsburgh, PA 15213</li>
+          <li>Tue–Fri 10–6 · Sat 10–8 · Sun 11–5</li>
+          <li>Closed Mondays</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="../index.html">Home</a></li><li><a href="explore.html">Explore</a></li><li><a href="exhibitions.html">Exhibitions</a></li><li><a href="tickets.html">Tickets</a></li><li><a href="checkout.html">Checkout</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-year>2026</span> MonoMuse. All rights reserved.</p>
+      <p>MonoMuse is a fictional museum created as a web design project.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

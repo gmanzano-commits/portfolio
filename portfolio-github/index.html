@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gabriela Manzano's Project Library</title>
+  <link rel="stylesheet" href="static/styles.css" />
+  <script src="static/main.js" defer></script>
+</head>
+<body class="home">
+
+  <!-- Decorative vine: built by main.js. Hover over it and the leaves fall. -->
+  <div class="vine" id="vine" aria-hidden="true"></div>
+
+  <header class="library-header">
+    <h1>Welcome to Gabriela Manzano's Project Library</h1>
+
+    <div class="hero-row">
+      <!-- Picture frame: drop your photo at static/headshot.jpg (or change the src) -->
+      <figure class="portrait-frame">
+        <div class="frame-mat">
+          <span class="frame-placeholder">Your photo here</span>
+          <img src="static/headshot.jpg" alt="Portrait of Gabriela Manzano" onerror="this.style.display='none'" />
+        </div>
+        <figcaption>Gabriela Manzano</figcaption>
+      </figure>
+
+      <!-- EDIT ME: your intro blurb -->
+      <div class="hero-text">
+      <p class="blurb">
+        I am a second-year university student interested in the intersection of technology and policy, with particular interests in cybersecurity, data science, and technology consulting. I am interested in how technology can be used to solve complex problems and how policy shapes the development and application of emerging technologies.
+      </p>
+      <a class="text-link linkedin-link" href="https://www.linkedin.com/in/gabriela-manzano-582866379" target="_blank" rel="noopener noreferrer">Connect with me on LinkedIn &rarr;</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="bookshelf">
+
+    <!-- ========== SHELF 1: TECH ========== -->
+    <section class="shelf" id="shelf-tech">
+      <h2 class="shelf-label">Tech</h2>
+      <div class="shelf-row">
+        <article class="highlight-book">
+          <span class="book-tag">Standout</span>
+          <h3>Post it!</h3>
+          <!-- EDIT ME: highlight project description -->
+          <p>A Data-Driven Bulletin Board for Campus Connection. Course project, 67250: Information Systems Milieux, Carnegie Mellon University. Best Societal Impact, Information Systems Milieux 2026 Poster Session.</p>
+          <a class="text-link" href="views/post-it.html">Read more</a>
+        </article>
+        <a class="button" href="views/tech.html">Open the Tech Portfolio</a>
+      </div>
+      <div class="shelf-board"></div>
+    </section>
+
+    <!-- ========== SHELF 2: WRITING ========== -->
+    <section class="shelf" id="shelf-writing">
+      <h2 class="shelf-label">Writing</h2>
+      <div class="shelf-row">
+        <!-- Standout project: the cybersecurity policy memo -->
+        <article class="highlight-book standout">
+          <span class="book-tag">Standout</span>
+          <h3>Exploiting Structural Vulnerabilities in Russian LLM-Driven Cyber Operations</h3>
+          <!-- EDIT ME: tweak the teaser, e.g. mention your Ukraine prediction -->
+          <p>A Cybersecurity policy memo which provides offensive and defensive recommendations for Ukraine to enact against Russia. Since writing this paper, Ukraine has started to implement similar tactics</p>
+          <a class="text-link" href="views/cyber-memo.html">Read more</a>
+        </article>
+        <a class="button" href="views/writing.html">Open the Writing Portfolio</a>
+      </div>
+      <div class="shelf-board"></div>
+    </section>
+
+    <!-- ========== SHELF 4: SKILLS ========== -->
+    <!-- Every skill uses a different palette color. Change --h to change a spine's height. -->
+    <section class="shelf" id="shelf-skills">
+      <h2 class="shelf-label">Skills</h2>
+      <div class="shelf-row skill-books">
+
+        <div class="skill-book c-forest"     style="--h:10rem"   title="Java">Java</div>
+        <div class="skill-book c-butter"     style="--h:8.5rem"  title="Python">Python</div>
+        <div class="skill-book c-blueberry"  style="--h:11rem"   title="SQL">SQL</div>
+        <div class="skill-book c-bubblegum"  style="--h:9rem"    title="HTML, CSS, JavaScript">HTML / CSS / JS</div>
+        <div class="skill-book c-grape"      style="--h:10.5rem" title="Stakeholder Analysis">Stakeholder Analysis</div>
+        <div class="skill-book c-orange"     style="--h:9.5rem"  title="Policy Memo Writing">Policy Writing</div>
+        <div class="skill-book c-olive lean" style="--h:9rem"    title="Data Analysis">Data Analysis</div>
+
+        <!-- stack of horizontal books at the end -->
+        <div class="book-stack">
+          <div class="stack-book c-earth" style="--w:9rem">design</div>
+          <div class="stack-book c-lilac" style="--w:7.5rem">UI/UX</div>
+          <div class="stack-book c-iced"  style="--w:8.5rem">Fundraising</div>
+        </div>
+
+      </div>
+      <div class="shelf-board"></div>
+    </section>
+
+    <!-- ========== SHELF 5: NOTABLE CLASSES ========== -->
+    <!-- Each book = one class. Copy a <div class="class-book ..."> to add more.
+         Color options: c-tea, c-forest, c-peach, c-blueberry, c-bubblegum,
+         c-earth, c-grape, c-lilac, c-butter, c-iced, c-orange, c-olive -->
+    <section class="shelf" id="shelf-classes">
+      <h2 class="shelf-label">Notable Classes</h2>
+
+      <!-- Row 1: first four classes -->
+      <div class="shelf-row class-books">
+
+        <div class="class-book c-forest">
+          <span class="course-num">67250</span>
+          <h3>Information Systems Milieux</h3>
+          <span class="book-note">Post it! poster session</span>
+        </div>
+
+        <!-- EDIT ME: swap in your real classes -->
+        <div class="class-book c-bubblegum">
+          <span class="course-num">84-274</span>
+          <h3>Introduction to technology and War</h3>
+          <span class="book-note">policy memo and research paper</span>
+        </div>
+
+        <div class="class-book c-blueberry">
+          <span class="course-num">67-262</span>
+          <h3>Database Design and Development</h3>
+          <span class="book-note">learning SQL and application</span>
+        </div>
+
+        <div class="class-book c-butter">
+          <span class="course-num">15-112</span>
+          <h3>Fundamentals of Programming and Computer Science</h3>
+          <span class="book-note">coding my original game</span>
+        </div>
+
+      </div>
+
+      <!-- Thin shelf between the two rows -->
+      <div class="shelf-board thin"></div>
+
+      <!-- Row 2: remaining classes -->
+      <div class="shelf-row class-books second-row">
+
+        <div class="class-book c-grape">
+          <span class="course-num">82-282</span>
+          <h3>Interpreting Global Texts and Cultures</h3>
+          <span class="book-note">applying cultural studies to modern music</span>
+        </div>
+
+        <div class="class-book c-tea">
+          <span class="course-num">12-121</span>
+          <h3>Introduction to Data Structures</h3>
+          <span class="book-note">learning java and larger programming</span>
+        </div>
+
+      </div>
+      <div class="shelf-board"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Gabriela Manzano</p>
+  </footer>
+
+</body>
+</html>

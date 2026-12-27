@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Writing | Gabriela Manzano</title>
+  <link rel="stylesheet" href="../static/styles.css" />
+  <script src="../static/main.js" defer></script>
+  <script src="../static/lightbox.js" defer></script>
+</head>
+<body class="subpage">
+
+  <nav class="top-nav">
+    <a href="../index.html">&larr; Back to the Library</a>
+    <span class="nav-links">
+      <a href="tech.html">Tech</a>
+      <a href="writing.html" aria-current="page">Writing</a>
+    </span>
+  </nav>
+
+  <!-- Decorative vine: built by main.js. Hover over it and the leaves fall. -->
+  <div class="vine" id="vine" aria-hidden="true"></div>
+
+  <header class="page-header">
+    <h1>Writing</h1>
+    <p class="blurb">Writing has always been a part of my identity. Lately, I have been working on personal projects such as my book, Without Accompaniments, a story which examines examining first-generation American identity, immigration policy, and family legal dynamics.
+                     Additionally, my love for cultural exploration and indentity transitioned into my acadmeic writing, with my paper, Debí Tirar Más Fotos: Lets Remember Our Cultural Histories. This paper explores how language can be never be translated fully through a case study on 
+                     Bad Bunny. I later entered Ignacio Arana Araya's research lab for his upcoming publication, Latin America: What Everybody Needs to Know. This served as my first technical exploration of political writing and inspired my policy memo on the cyber war between Ukraine and Russia. 
+                     From personal projects, research, and academic papers, keep on reading to see how writing has shaped me as a person.  
+ </p>
+  </header>
+
+  <main class="project-list">
+
+    <!-- ============ STANDOUT: CYBER POLICY MEMO ============ -->
+    <section class="writing-group" aria-labelledby="standout-heading">
+      <h2 id="standout-heading" class="group-title">Standout</h2>
+
+      <article class="project-card bubble featured" id="cyber-memo">
+        <span class="featured-badge">Standout project</span>
+        <h3>Exploiting Structural Vulnerabilities in Russian LLM-Driven Cyber Operations</h3>
+        <p class="meta">Cybersecurity policy memo &middot; To: Mykhailo Fedorov, Minister of Digital Transformation of Ukraine</p>
+        <p>
+          A policy memo on how Russia's growing integration of large language models into its
+          cyber operations creates structural weaknesses, and how Ukraine can exploit them to
+          secure its national critical infrastructure.
+        </p>
+        <p>
+          EDIT ME: say what you predicted about Ukraine's next cyber implementation and what happened.
+        </p>
+        <p class="card-links">
+          <a class="bubble-link" href="https://docs.google.com/document/d/1EzWLaxnJK4CEvXLdUpe74wc1xyiFiqU1Ofeo0gU2uxk/edit?tab=t.ly6iigyv0hrc" target="_blank" rel="noopener">Read the memo</a>
+        </p>
+      </article>
+    </section>
+
+    <!-- ============ BIG PROJECTS ============ -->
+    <section class="writing-group" aria-labelledby="big-projects-heading">
+      <h2 id="big-projects-heading" class="group-title">Big Projects</h2>
+
+      <!-- Without Accompaniments -->
+      <article class="project-card bubble" id="without-accompaniments">
+        <h3>Without Accompaniments</h3>
+        <p class="meta">EDIT ME: genre &middot; status</p>
+        <p>EDIT ME: a description of Without Accompaniments.</p>
+        <p class="card-links">
+          <a class="bubble-link" href="#">Read more</a>
+        </p>
+      </article>
+
+      <!-- Latin America: What Everyone Needs to Know -->
+      <article class="project-card bubble" id="latin-america">
+        <h3>Latin America: What Everyone Needs to Know</h3>
+        <p class="meta">EDIT ME: course / context &middot; year</p>
+        <p>EDIT ME: a short overview of your work on Latin America.</p>
+
+        <div class="bubble-grid">
+
+          <div class="sub-bubble" id="book-description">
+            <h4>Book Description</h4>
+            <p>EDIT ME: what the book covers and how your project relates to it.</p>
+            <p class="card-links"><a class="bubble-link" href="#">Link to the book</a></p>
+          </div>
+
+          <div class="sub-bubble" id="sql-graphs">
+            <h4>SQL Graphs</h4>
+            <p class="gallery-hint">Click a graph to hang it on the wall.</p>
+            <p>
+              Weighted survey queries comparing Latin America, Anglophone countries, and Europe
+              on religious and associational life, and on happiness and life satisfaction.
+              They back up Research Memo 2.
+            </p>
+            <div class="graph-gallery">
+              <figure class="graph-slot">
+                <img src="../static/query1.png" alt="SQL query and results table: church membership, church activity, and arts/music activity by region. Latin America 55.2%, 31.9%, 12%; Anglophone 41.2%, 19.3%, 15.3%; Europe 25.1%, 10.8%, 6.4%." />
+                <figcaption>Religious and associational life is stronger in Latin America.</figcaption>
+              </figure>
+              <figure class="graph-slot">
+                <img src="../static/query2.png" alt="SQL query and results table: share very happy and mean life satisfaction by region. Latin America 44% and 7.74; Anglophone 27% and 7.22; Europe 21% and 6.99." />
+                <figcaption>Latin Americans report higher happiness and life satisfaction.</figcaption>
+              </figure>
+              <!-- Copy a figure block for each additional graph -->
+            </div>
+
+            <details class="sql-details">
+              <summary>View the SQL queries</summary>
+<pre><code>-- Query 1: religious and associational life
+SELECT grp,
+  ROUND(100.0*SUM(CASE WHEN Q94 IN (1,2) THEN W_WEIGHT END)
+        /SUM(CASE WHEN Q94&gt;=0 THEN W_WEIGHT END),1) AS church_member,
+  ROUND(100.0*SUM(CASE WHEN Q94 = 2 THEN W_WEIGHT END)
+        /SUM(CASE WHEN Q94&gt;=0 THEN W_WEIGHT END),1) AS church_active,
+  ROUND(100.0*SUM(CASE WHEN Q95 IN (1,2) THEN W_WEIGHT END)
+        /SUM(CASE WHEN Q95&gt;=0 THEN W_WEIGHT END),1) AS sport_member,
+  ROUND(100.0*SUM(CASE WHEN Q95 = 2 THEN W_WEIGHT END)
+        /SUM(CASE WHEN Q95&gt;=0 THEN W_WEIGHT END),1) AS sport_active,
+  ROUND(100.0*SUM(CASE WHEN Q96 IN (1,2) THEN W_WEIGHT END)
+        /SUM(CASE WHEN Q96&gt;=0 THEN W_WEIGHT END),1) AS arts_music_member,
+  ROUND(100.0*SUM(CASE WHEN Q96 = 2 THEN W_WEIGHT END)
+        /SUM(CASE WHEN Q96&gt;=0 THEN W_WEIGHT END),1) AS arts_music_active
+FROM g
+GROUP BY grp
+ORDER BY CASE grp WHEN 'Latin America' THEN 1 WHEN 'Anglophone' THEN 2 WHEN
+'Europe' THEN 3 ELSE 4 END;
+
+-- Query 2: happiness and life satisfaction
+SELECT grp,
+  ROUND(100.0*SUM(CASE WHEN Q46=1 THEN W_WEIGHT END)
+        /SUM(CASE WHEN Q46&gt;0 THEN W_WEIGHT END),1) AS pct_very_happy,
+  ROUND(100.0*SUM(CASE WHEN Q46 IN (1,2) THEN W_WEIGHT END)
+        /SUM(CASE WHEN Q46&gt;0 THEN W_WEIGHT END),1) AS pct_happy_or_very,
+  ROUND(SUM(CASE WHEN Q49&gt;0 THEN Q49*W_WEIGHT END)
+        /SUM(CASE WHEN Q49&gt;0 THEN W_WEIGHT END),2) AS mean_life_satisfaction
+FROM g
+GROUP BY grp
+ORDER BY CASE grp WHEN 'Latin America' THEN 1 WHEN 'Anglophone' THEN 2 WHEN
+'Europe' THEN 3 ELSE 4 END;</code></pre>
+            </details>
+          </div>
+
+          <div class="sub-bubble" id="research-memos">
+            <h4>Research Memos</h4>
+            <p>EDIT ME: discuss your research process, findings, and what surprised you.</p>
+            <ul class="memo-list">
+              <li>
+                <a class="bubble-link" href="https://docs.google.com/document/d/1TullxDHP8BSNlggmp0RAW1YUhyt_wvUjDYITmCa0S2Q/edit?tab=t.0" target="_blank" rel="noopener">Memo 1: Why is Latin American obsessed with Writing Constitutions </a>
+                <!-- Draws on Elkins, Ginsburg & Melton, The Endurance of National Constitutions -->
+              </li>
+              <li>
+                <a class="bubble-link" href="https://docs.google.com/document/d/1gGGqau-44jSXv-1gvivR740DFuAFJaH9ZcksKEh2pP4/edit?usp=drive_link" target="_blank" rel="noopener">Memo 2: The importance of Family in Latin America</a>
+                <!-- Starts from Sanchez-Aguirre et al., "The value of festivals in Latin America"; uses the SQL graphs above -->
+              </li>
+              <!-- Copy an li for each memo -->
+            </ul>
+          </div>
+
+        </div>
+  
+    </section>
+
+    <!-- ============ OTHER WRITTEN PAPERS ============ -->
+    <section class="writing-group" aria-labelledby="papers-heading">
+      <h2 id="papers-heading" class="group-title">Other Written Papers</h2>
+
+      <article class="project-card bubble" id="bad-bunny-analysis">
+        <h3>Bad Bunny &amp; Popular Music as Cultural Artifact</h3>
+        <p class="meta">Cultural analysis &middot; <em>Deb&iacute; Tirar M&aacute;s Fotos: Let&rsquo;s Remember Our Cultural Histories</em></p>
+        <p>
+          A look at Bad Bunny, Spotify&rsquo;s most-streamed artist globally in 2025, and what his
+          music says about Puerto Rican culture and memory.
+          EDIT ME: add your argument for why popular music is a cultural artifact.
+        </p>
+        <p class="card-links">
+          <a class="bubble-link" href="https://docs.google.com/document/d/1kgA_KtOxLWXwGRoLhpi5_4rFlgvu6xkmg7ZXb0fC_H4/edit?tab=t.0" target="_blank" rel="noopener">Read the analysis</a>
+        </p>
+      </article>
+
+      <!-- Copy a project-card bubble for each new paper -->
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Gabriela Manzano</p>
+  </footer>
+
+</body>
+</html>

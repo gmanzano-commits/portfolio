@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MonoMuse — Home</title>
+  <meta name="description" content="MonoMuse is a contemporary museum exploring the connection between art, nature, and human creativity.">
+  <meta name="theme-color" content="#0f3523">
+  <link rel="icon" href="static/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="static/style.css">
+  <script src="static/script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="MonoMuse Museum, home">Mono<span class="brand-muse">Muse</span><span class="brand-sub">Museum</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="views/explore.html">Explore</a>
+        <a href="views/exhibitions.html">Exhibitions</a>
+        <a href="views/tickets.html">Tickets</a>
+        <a href="views/checkout.html">Checkout <span class="cart-badge" data-cart-count aria-label="items in cart"></span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <img class="hero-img" src="static/images/building.jpg" alt="The MonoMuse building with its reflecting pool and sculptures" fetchpriority="high">
+  <div class="hero-shade"></div>
+  <div class="wrap hero-inner">
+    <p class="eyebrow eyebrow-light" id="greeting">Welcome to MonoMuse Museum</p>
+    <h1>Where art meets the <em>living</em> world.</h1>
+    <p class="lead">Immersive exhibitions and interactive installations that explore how nature, technology and human creativity shape one another.</p>
+    <div class="hero-actions">
+      <a class="btn btn-pink" href="views/tickets.html">Buy tickets</a>
+      <a class="btn btn-ghost-light" href="views/exhibitions.html">See exhibitions</a>
+    </div>
+    <p class="open-status" id="open-status" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="reveal">
+      <p class="eyebrow">About the museum</p>
+      <h2>A place to see how <em>natural innovation</em> is reshaping art.</h2>
+      <p class="lead">MonoMuse is a contemporary museum focused on exploring the connection between art, nature, and human creativity. Through immersive exhibitions, interactive installations, and rotating collections, MonoMuse encourages visitors to experience how natural innovation is reshaping the way we create, interpret, and engage with art.</p>
+      <div class="readmore">
+        <p id="short-text">At MonoMuse, visitors explore the intersection of art, nature, and technology through immersive installations and interactive exhibits.</p>
+        <p id="long-text" hidden>Our exhibitions combine natural elements with cutting-edge technology to create unique experiences. Visitors can interact with digital projections that respond to movement, explore augmented reality art, and witness installations where nature and technology converge. MonoMuse aims to inspire curiosity, creativity, and a deeper understanding of how art can reflect and enhance our relationship with the natural world.</p>
+        <button id="read-toggle" type="button" aria-expanded="false" aria-controls="long-text">Read more</button>
+      </div>
+    </div>
+
+    <aside class="card hours reveal" aria-labelledby="hours-title">
+      <h3 id="hours-title">Hours</h3>
+      <ul>
+        <li data-days="1"><span>Monday</span><span>Closed</span></li>
+        <li data-days="2,3,4,5"><span>Tuesday – Friday</span><span>10 AM – 6 PM</span></li>
+        <li data-days="6"><span>Saturday</span><span>10 AM – 8 PM</span></li>
+        <li data-days="0"><span>Sunday</span><span>11 AM – 5 PM</span></li>
+      </ul>
+      <a class="btn btn-block" style="margin-top:1.5rem" href="views/tickets.html">Buy tickets</a>
+    </aside>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Now showing</p>
+      <h2>Three ways to step inside the work.</h2>
+    </div>
+    <div class="cards-3">
+      <a class="tile reveal" href="views/exhibitions.html#living-canvas">
+        <img src="static/images/living-canvas.jpg" alt="Visitors walking through a glowing indoor forest" loading="lazy">
+        <div class="tile-body"><h3>Living Canvas: The Breathing Forest</h3><p>An indoor forest that evolves with every visitor.</p><span class="go">Learn more →</span></div>
+      </a>
+      <a class="tile reveal" href="views/exhibitions.html#pollinators-journey">
+        <img src="static/images/pollinators-journey.jpg" alt="Visitors guiding glowing light between a giant bee and butterfly" loading="lazy">
+        <div class="tile-body"><h3>Pollinator’s Journey: Become the Ecosystem</h3><p>Cooperate with others to bring the garden to life.</p><span class="go">Learn more →</span></div>
+      </a>
+      <a class="tile reveal" href="views/exhibitions.html#echoes-of-light">
+        <img src="static/images/echoes-of-light.jpg" alt="Visitors silhouetted against a wall of swirling light" loading="lazy">
+        <div class="tile-body"><h3>Echoes of Light</h3><p>Light, sound and space that shift with emotion.</p><span class="go">Learn more →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="reveal">
+      <p class="eyebrow">Watch</p>
+      <h2>A glimpse of what <em>awaits</em>.</h2>
+      <p class="lead">Take a look at the kind of experiences waiting for you, then pick a day that suits you. Every open day has tickets on sale.</p>
+      <a class="btn" href="views/tickets.html">Plan your visit</a>
+    </div>
+    <div class="video reveal">
+      <iframe src="https://www.youtube.com/embed/VaMyc4UtC_Q?si=3LTU_YcTMSiDIrcB" title="MonoMuse video" loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <img class="logo-plaque reveal" src="static/images/logo.jpg" alt="MonoMuse Museum logo with flowers" loading="lazy">
+    <div class="reveal">
+      <p class="eyebrow eyebrow-light">Visit us</p>
+      <h2>1 Schenley Park,<br>Pittsburgh, PA</h2>
+      <p>Come explore the evolving relationship between art and nature. Students and curious minds of all ages are welcome.</p>
+      <div class="actions">
+        <a class="btn btn-pink" href="views/tickets.html">Buy tickets</a>
+        <a class="btn btn-ghost-light" href="views/explore.html#location">Get directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html">Mono<span class="brand-muse">Muse</span></a>
+        <p>A contemporary museum exploring the connection between art, nature, and human creativity.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li>1 Schenley Park</li>
+          <li>Pittsburgh, PA 15213</li>
+          <li>Tue–Fri 10–6 · Sat 10–8 · Sun 11–5</li>
+          <li>Closed Mondays</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="index.html">Home</a></li><li><a href="views/explore.html">Explore</a></li><li><a href="views/exhibitions.html">Exhibitions</a></li><li><a href="views/tickets.html">Tickets</a></li><li><a href="views/checkout.html">Checkout</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-year>2026</span> MonoMuse. All rights reserved.</p>
+      <p>MonoMuse is a fictional museum created as a web design project.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
